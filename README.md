@@ -20,9 +20,10 @@ on the route you navigate on your Hammerhead Karoo. The Karoo shows climbs as
 Companion of the [ClimbNamer browser extension](https://github.com/bertpinoy/ClimbNamer) for
 the Hammerhead dashboard.
 
-> **Not affiliated with Hammerhead or SRAM.** ClimbNamer is an independent project. Hammerhead and
-> Karoo are trademarks of SRAM, LLC; the Hammerhead logo is SRAM's official logo art and is shown
-> only to indicate that this extension is made for the Hammerhead Karoo.
+> **Built under the Hammerhead developer program.** ClimbNamer is developed and maintained by
+> bertpinoy under a developer agreement with SRAM; it is not made or supported by Hammerhead or SRAM.
+> Hammerhead and Karoo are trademarks of SRAM, LLC; the Hammerhead logo is SRAM's official logo art
+> and is shown to indicate that this extension is made for the Hammerhead Karoo.
 
 > **Version 1.0.** Tested on real rides on a Karoo 3. **Coming soon to the Extension Library on the
 > Karoo.** Until then, install it as described under [Install on a Karoo](#install-on-a-karoo).
