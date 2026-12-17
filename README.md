@@ -15,8 +15,8 @@ the Hammerhead dashboard.
 
 > **Not affiliated with Hammerhead or SRAM.** ClimbNamer is an independent project.
 
-> **Version 1.0.** Tested on real rides on a Karoo 3. Submitted to SRAM for the Hammerhead Extension
-> Library; until it's approved, install it as described under [Install on a Karoo](#install-on-a-karoo).
+> **Version 1.0.** Tested on real rides on a Karoo 3. **Coming soon to the Extension Library on the
+> Karoo.** Until then, install it as described under [Install on a Karoo](#install-on-a-karoo).
 
 ## What it does
 
@@ -103,8 +103,8 @@ length, approach length, where you join the route, and whether the elevation pro
 
 Needs a Karoo with extension support (karoo-ext); tested on a Karoo 3.
 
-**From the Extension Library** (once approved by SRAM): open the Extension Library on the Karoo,
-install ClimbNamer, and updates arrive automatically.
+**From the Extension Library** (coming soon): open the Extension Library on the Karoo, install
+ClimbNamer, and updates arrive automatically.
 
 **Until then, with your own Hammerhead developer account:** enable the developer settings at
 [dashboard.hammerhead.io/developer/signup](https://dashboard.hammerhead.io/developer/signup), add a
