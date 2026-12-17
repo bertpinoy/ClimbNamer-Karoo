@@ -1,5 +1,12 @@
 # ClimbNamer for Karoo
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/hammerhead-wordmark-white.png">
+    <img src="docs/brand/hammerhead-wordmark-black.png" alt="Hammerhead" width="240">
+  </picture>
+</p>
+
 [![Build](https://img.shields.io/github/actions/workflow/status/bertpinoy/ClimbNamer-Karoo/build.yml)](https://github.com/bertpinoy/ClimbNamer-Karoo/actions/workflows/build.yml)
 [![Downloads](https://img.shields.io/github/downloads/bertpinoy/ClimbNamer-Karoo/climbnamer.apk)](https://github.com/bertpinoy/ClimbNamer-Karoo/releases)
 [![License](https://img.shields.io/github/license/bertpinoy/ClimbNamer-Karoo)](https://github.com/bertpinoy/ClimbNamer-Karoo/blob/main/LICENSE)
@@ -13,7 +20,9 @@ on the route you navigate on your Hammerhead Karoo. The Karoo shows climbs as
 Companion of the [ClimbNamer browser extension](https://github.com/bertpinoy/ClimbNamer) for
 the Hammerhead dashboard.
 
-> **Not affiliated with Hammerhead or SRAM.** ClimbNamer is an independent project.
+> **Not affiliated with Hammerhead or SRAM.** ClimbNamer is an independent project. Hammerhead and
+> Karoo are trademarks of SRAM, LLC; the Hammerhead logo is SRAM's official logo art and is shown
+> only to indicate that this extension is made for the Hammerhead Karoo.
 
 > **Version 1.0.** Tested on real rides on a Karoo 3. **Coming soon to the Extension Library on the
 > Karoo.** Until then, install it as described under [Install on a Karoo](#install-on-a-karoo).
